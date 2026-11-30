@@ -1511,7 +1511,7 @@ const CONTINIA_LINKS = {
   }],
   social: [{
     label: "Built inside Business Central",
-    svg: "../assets/social/built-inside.png",
+    svg: "../assets/social/built-inside-2026.svg",
     size: 92,
     href: "https://appsource.microsoft.com/en-us/marketplace/apps?search=continia"
   }, {
@@ -1569,7 +1569,11 @@ const CSS = `
 .cnt-sitefooter__social a[aria-label="ISO 27001"] { order: 2; }
 .cnt-sitefooter__social a[aria-label="Built inside Business Central"] { order: 3; }
 .cnt-sitefooter__social a[aria-label="Microsoft Marketplace"] { order: 4; }
-.cnt-sitefooter__social a[aria-label="Built inside Business Central"] img { height: 36px !important; width: auto !important; max-width: 100% !important; }
+/* The 2026 mark is a pill with two lines of type inside it, not a wordmark:
+   at the 36px the flat badge used, "Business Central" set smaller than the
+   Microsoft wordmark beside it. 52px is where the two lines of type match
+   that wordmark optically — the height is larger, the type is not. */
+.cnt-sitefooter__social a[aria-label="Built inside Business Central"] img { height: 52px !important; width: auto !important; max-width: 100% !important; }
 .cnt-sitefooter__social a[aria-label="Microsoft Marketplace"] img { height: 34px !important; width: auto !important; max-width: 100% !important; }
 .cnt-sitefooter__social a[aria-label="ISO 27001"] img { height: 68px !important; width: auto !important; max-width: 100% !important; }
 @media (max-width: 1160px) {
@@ -1578,7 +1582,7 @@ const CSS = `
      Give brand the full width and drop the nav to three equal columns. */
   .cnt-sitefooter__top { grid-template-columns: 1fr 1fr 1fr; }
   .cnt-sitefooter__brand { grid-column: 1 / -1; }
-  .cnt-sitefooter__social a[aria-label="Built inside Business Central"] img { height: 29px !important; }
+  .cnt-sitefooter__social a[aria-label="Built inside Business Central"] img { height: 42px !important; }
   .cnt-sitefooter__social a[aria-label="Microsoft Marketplace"] img { height: 27px !important; }
   .cnt-sitefooter__social a[aria-label="ISO 27001"] img { height: 54px !important; }
 }
